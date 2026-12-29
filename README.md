@@ -26,6 +26,19 @@ aditya@aadixlab:~$ cat focus.txt
 Agentic AI  ·  Reliable software  ·  Applied machine learning
 ```
 
+## ▸ Developer analytics
+
+<p align="center"><img src="assets/telemetry.svg" width="100%" alt="Developer telemetry: 4 repositories, 139 contributions, 20 active days and a 5-day longest streak, as of December 29, 2026."/></p>
+<p align="center"><img src="assets/language-composition.svg" width="100%" alt="Repository language breakdown from GitHub: CodeCraft 99.9% Python, ArthSaarthi 99% Python and DSA 100% Java."/></p>
+<p align="center">
+  <img width="90%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=AadiXLab&amp;theme=dark&amp;background=171017&amp;border=592235&amp;ring=FB7185&amp;fire=F43F5E&amp;currStreakLabel=FB7185&amp;sideLabels=FDA4AF&amp;dates=AF8B99&amp;currStreakNum=FFF1F2&amp;sideNums=FFF1F2"/>
+</p>
+<p align="center">
+  <img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=AadiXLab&amp;bg_color=171017&amp;color=FDA4AF&amp;line=F43F5E&amp;point=FB7185&amp;area=true&amp;area_color=BE123C&amp;border_color=592235&amp;custom_title=Contribution%20Activity"/>
+</p>
+
+<sub>The telemetry and language cards are dated snapshots of GitHub's displayed public data; the streak and activity widgets refresh via external providers and may be cached. The animated sweep is decorative, not additional activity. See the native contribution calendar below for source data.</sub>
+
 ## ▸ Featured projects
 
 | Project | What it demonstrates |
@@ -33,11 +46,6 @@ Agentic AI  ·  Reliable software  ·  Applied machine learning
 | **[CodeCraft](https://github.com/AadiXLab/CodeCraft)** | Agentic GenAI system that converts natural-language requirements into validated, runnable CRUD apps. Combines structured requirement analysis, local RAG, LangGraph orchestration, template-based generation and automated verification. |
 | **[ArthSaarthi AI](https://github.com/AadiXLab/ArthSaarthi-LLM-Powered-Financial-Intelligence-System-)** | AI-powered financial planning prototype combining goal forecasting, portfolio modeling, Monte Carlo simulation and a conversational LLM layer. |
 | **[DSA](https://github.com/AadiXLab/DSA)** | Java-based data structures, algorithms and coding-interview problem solving. |
-
-<p align="center">
-  <a href="https://github.com/AadiXLab/CodeCraft"><img height="135" alt="CodeCraft project card" src="https://github-readme-stats.vercel.app/api/pin/?username=AadiXLab&amp;repo=CodeCraft&amp;bg_color=171017&amp;title_color=FB7185&amp;text_color=E7CBD4&amp;icon_color=F43F5E&amp;border_color=592235"/></a>
-  <a href="https://github.com/AadiXLab/ArthSaarthi-LLM-Powered-Financial-Intelligence-System-"><img height="135" alt="ArthSaarthi project card" src="https://github-readme-stats.vercel.app/api/pin/?username=AadiXLab&amp;repo=ArthSaarthi-LLM-Powered-Financial-Intelligence-System-&amp;bg_color=171017&amp;title_color=FB7185&amp;text_color=E7CBD4&amp;icon_color=F43F5E&amp;border_color=592235"/></a>
-</p>
 
 ## ▸ Technology stack
 
@@ -48,21 +56,6 @@ Agentic AI  ·  Reliable software  ·  Applied machine learning
 | Generative AI | ![LangGraph](https://img.shields.io/badge/LangGraph-171017?style=flat-square&amp;logo=langgraph&amp;logoColor=FB7185) ![Ollama](https://img.shields.io/badge/Ollama-171017?style=flat-square&amp;logo=ollama&amp;logoColor=FB7185) ![Gemini](https://img.shields.io/badge/Gemini-171017?style=flat-square&amp;logo=googlegemini&amp;logoColor=FB7185) ![RAG](https://img.shields.io/badge/RAG-171017?style=flat-square) ![Groq](https://img.shields.io/badge/Groq-171017?style=flat-square) |
 | Application engineering | ![FastAPI](https://img.shields.io/badge/FastAPI-171017?style=flat-square&amp;logo=fastapi&amp;logoColor=FB7185) ![Streamlit](https://img.shields.io/badge/Streamlit-171017?style=flat-square&amp;logo=streamlit&amp;logoColor=FB7185) ![React](https://img.shields.io/badge/React-171017?style=flat-square&amp;logo=react&amp;logoColor=FB7185) ![Pydantic](https://img.shields.io/badge/Pydantic-171017?style=flat-square&amp;logo=pydantic&amp;logoColor=FB7185) ![Pytest](https://img.shields.io/badge/pytest-171017?style=flat-square&amp;logo=pytest&amp;logoColor=FB7185) |
 | Data, cloud & tools | ![SQLite](https://img.shields.io/badge/SQLite-171017?style=flat-square&amp;logo=sqlite&amp;logoColor=FB7185) ![Azure](https://img.shields.io/badge/Azure-171017?style=flat-square) ![Git](https://img.shields.io/badge/Git-171017?style=flat-square&amp;logo=git&amp;logoColor=FB7185) ![GitHub](https://img.shields.io/badge/GitHub-171017?style=flat-square&amp;logo=github&amp;logoColor=FB7185) ![Power BI](https://img.shields.io/badge/Power_BI-171017?style=flat-square) |
-
-## ▸ Developer analytics
-
-<p align="center">
-  <a href="https://github.com/AadiXLab"><img height="175" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AadiXLab&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=171017&amp;title_color=FB7185&amp;text_color=E7CBD4&amp;icon_color=F43F5E&amp;border_color=592235"/></a>
-  <a href="https://github.com/AadiXLab?tab=repositories"><img height="175" alt="Most used repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AadiXLab&amp;layout=compact&amp;langs_count=6&amp;exclude_repo=AadiXLab&amp;bg_color=171017&amp;title_color=FB7185&amp;text_color=E7CBD4&amp;border_color=592235"/></a>
-</p>
-<p align="center">
-  <img width="90%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=AadiXLab&amp;theme=dark&amp;background=171017&amp;border=592235&amp;ring=FB7185&amp;fire=F43F5E&amp;currStreakLabel=FB7185&amp;sideLabels=FDA4AF&amp;dates=AF8B99&amp;currStreakNum=FFF1F2&amp;sideNums=FFF1F2"/>
-</p>
-<p align="center">
-  <img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=AadiXLab&amp;bg_color=171017&amp;color=FDA4AF&amp;line=F43F5E&amp;point=FB7185&amp;area=true&amp;area_color=BE123C&amp;border_color=592235&amp;custom_title=Contribution%20Activity"/>
-</p>
-
-<sub>Analytics are generated from public GitHub activity by external widget providers and may be cached. Repository languages measure code composition, not proficiency. See my <a href="https://github.com/AadiXLab#year-list-container">native GitHub contribution calendar</a> for the platform's source data.</sub>
 
 ## ▸ Experience &amp; credentials
 
