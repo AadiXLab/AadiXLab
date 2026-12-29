@@ -36,6 +36,6 @@ The documented workflow uses the Avenue Dataset test split (21 videos in the pro
 
 ## Project status
 
-System documentation and academic report exist. A separate public source repository, installation steps, screenshots and evaluation artifacts are pending the original approved source package. The project was developed as a team; this page summarizes the shared academic project for Aditya Jaiswal's portfolio.
+System documentation and academic report exist. The [public SENTINEL X repository](https://github.com/AadiXLab/SENTINEL-X) is initialized as a documentation-first showcase. Source code, installation steps, screenshots and evaluation artifacts are pending the original approved source package. The project was developed as a team; this page summarizes the shared academic project for Aditya Jaiswal's portfolio.
 
 [Return to the profile](https://github.com/AadiXLab)
