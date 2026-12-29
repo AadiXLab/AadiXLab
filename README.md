@@ -44,15 +44,34 @@ Agentic AI  ·  Reliable software  ·  Applied machine learning
 | Project | What it demonstrates |
 | :-- | :-- |
 | **[CodeCraft](https://github.com/AadiXLab/CodeCraft)** | Agentic GenAI system that converts natural-language requirements into validated, runnable CRUD apps. Combines structured requirement analysis, local RAG, LangGraph orchestration, template-based generation and automated verification. |
+| **[SENTINEL X](#sentinel-x--computer-vision-and-explainable-ai)** · Major project | Context-aware video anomaly detection prototype with object tracking, behavior analysis, dynamic risk scoring and explainable alerts. |
 | **[ArthSaarthi AI](https://github.com/AadiXLab/ArthSaarthi-LLM-Powered-Financial-Intelligence-System-)** | AI-powered financial planning prototype combining goal forecasting, portfolio modeling, Monte Carlo simulation and a conversational LLM layer. |
 | **[DSA](https://github.com/AadiXLab/DSA)** | Java-based data structures, algorithms and coding-interview problem solving. |
+
+### SENTINEL X — Computer Vision and Explainable AI
+
+**Major project · AI-based surveillance anomaly detection system**
+
+SENTINEL X is an academic computer vision system designed to flag potentially unusual events in CCTV footage and assist a human reviewer. It integrates multi-object tracking with interpretable behavior analysis and a context-aware risk engine.
+
+<p align="center"><img src="assets/sentinel-x-architecture.svg" width="100%" alt="SENTINEL X architecture: video frames, object detection, multi-object tracking, behavior modules, contextual risk scoring, explainable alerts and human review dashboard."/></p>
+
+- **Detection & tracking:** YOLOv8 with OpenCV HOG person-detection fallback; IoU and centroid-based tracking with track histories.
+- **Behavior analysis:** loitering, abandoned objects and unusual movement using optical flow and statistical deviation.
+- **Context-aware risk engine:** zone-specific thresholds and score fusion to categorize alerts by risk level.
+- **Explainability & human-in-the-loop:** event-level evidence, risk categories, visual annotations, timeline, CSV logs and review feedback in a Streamlit dashboard.
+- **Evaluation:** supports video-based evaluation using the Avenue anomaly detection dataset.
+
+**Stack:** Python · YOLOv8 · OpenCV · Farnebäck optical flow · NumPy · Streamlit
+
+<sub>Academic project; repository and demonstration links have not yet been added.</sub>
 
 ## ▸ Technology stack
 
 | Area | Technologies |
 | :-- | :-- |
 | Programming | ![Python](https://img.shields.io/badge/Python-171017?style=flat-square&amp;logo=python&amp;logoColor=FB7185) ![Java](https://img.shields.io/badge/Java-171017?style=flat-square&amp;logo=openjdk&amp;logoColor=FB7185) ![SQL](https://img.shields.io/badge/SQL-171017?style=flat-square&amp;logo=sqlite&amp;logoColor=FB7185) |
-| AI & data | ![TensorFlow](https://img.shields.io/badge/TensorFlow-171017?style=flat-square&amp;logo=tensorflow&amp;logoColor=FB7185) ![scikit-learn](https://img.shields.io/badge/scikit--learn-171017?style=flat-square&amp;logo=scikitlearn&amp;logoColor=FB7185) ![OpenCV](https://img.shields.io/badge/OpenCV-171017?style=flat-square&amp;logo=opencv&amp;logoColor=FB7185) ![NumPy](https://img.shields.io/badge/NumPy-171017?style=flat-square&amp;logo=numpy&amp;logoColor=FB7185) ![Pandas](https://img.shields.io/badge/Pandas-171017?style=flat-square&amp;logo=pandas&amp;logoColor=FB7185) |
+| AI & data | ![TensorFlow](https://img.shields.io/badge/TensorFlow-171017?style=flat-square&amp;logo=tensorflow&amp;logoColor=FB7185) ![scikit-learn](https://img.shields.io/badge/scikit--learn-171017?style=flat-square&amp;logo=scikitlearn&amp;logoColor=FB7185) ![OpenCV](https://img.shields.io/badge/OpenCV-171017?style=flat-square&amp;logo=opencv&amp;logoColor=FB7185) ![YOLOv8](https://img.shields.io/badge/YOLOv8-171017?style=flat-square&amp;logoColor=FB7185) ![NumPy](https://img.shields.io/badge/NumPy-171017?style=flat-square&amp;logo=numpy&amp;logoColor=FB7185) ![Pandas](https://img.shields.io/badge/Pandas-171017?style=flat-square&amp;logo=pandas&amp;logoColor=FB7185) |
 | Generative AI | ![LangGraph](https://img.shields.io/badge/LangGraph-171017?style=flat-square&amp;logo=langgraph&amp;logoColor=FB7185) ![Ollama](https://img.shields.io/badge/Ollama-171017?style=flat-square&amp;logo=ollama&amp;logoColor=FB7185) ![Gemini](https://img.shields.io/badge/Gemini-171017?style=flat-square&amp;logo=googlegemini&amp;logoColor=FB7185) ![RAG](https://img.shields.io/badge/RAG-171017?style=flat-square) ![Groq](https://img.shields.io/badge/Groq-171017?style=flat-square) |
 | Application engineering | ![FastAPI](https://img.shields.io/badge/FastAPI-171017?style=flat-square&amp;logo=fastapi&amp;logoColor=FB7185) ![Streamlit](https://img.shields.io/badge/Streamlit-171017?style=flat-square&amp;logo=streamlit&amp;logoColor=FB7185) ![React](https://img.shields.io/badge/React-171017?style=flat-square&amp;logo=react&amp;logoColor=FB7185) ![Pydantic](https://img.shields.io/badge/Pydantic-171017?style=flat-square&amp;logo=pydantic&amp;logoColor=FB7185) ![Pytest](https://img.shields.io/badge/pytest-171017?style=flat-square&amp;logo=pytest&amp;logoColor=FB7185) |
 | Data, cloud & tools | ![SQLite](https://img.shields.io/badge/SQLite-171017?style=flat-square&amp;logo=sqlite&amp;logoColor=FB7185) ![Azure](https://img.shields.io/badge/Azure-171017?style=flat-square) ![Git](https://img.shields.io/badge/Git-171017?style=flat-square&amp;logo=git&amp;logoColor=FB7185) ![GitHub](https://img.shields.io/badge/GitHub-171017?style=flat-square&amp;logo=github&amp;logoColor=FB7185) ![Power BI](https://img.shields.io/badge/Power_BI-171017?style=flat-square) |
@@ -72,8 +91,6 @@ Agentic AI  ·  Reliable software  ·  Applied machine learning
 - Cisco Networking Academy — Data Analytics Essentials
 - Cisco Networking Academy — Introduction to Modern AI
 - Cisco Networking Academy — Apply AI: Analyze Customer Reviews
-
-**Research &amp; academic work:** SENTINEL X — explainable CCTV anomaly detection with context-aware risk scoring (academic project).
 
 ---
 
