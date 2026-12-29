@@ -12,6 +12,11 @@
   <a href="#-developer-analytics"><img alt="GitHub activity" src="https://img.shields.io/badge/GITHUB-ANALYTICS-E11D48?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white&amp;labelColor=171017"/></a>
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/aadijaiswal0808/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/CONNECT-LINKEDIN-BE123C?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=171017"/></a>
+  <a href="public-resume.md"><img alt="Public portfolio CV" src="https://img.shields.io/badge/VIEW-PUBLIC_CV-9F1239?style=for-the-badge&amp;labelColor=171017"/></a>
+</p>
+
 ## `> whoami`
 
 I'm **Aditya Jaiswal**, a final-year B.Tech Computer Science & Engineering (Data Science) student at **UPES**, graduating in 2027. I build intelligent, data-driven applications with an emphasis on reliable AI integration, practical software engineering and explainable results.
@@ -28,8 +33,8 @@ Agentic AI  ·  Reliable software  ·  Applied machine learning
 
 ## ▸ Developer analytics
 
-<p align="center"><img src="assets/telemetry.svg" width="100%" alt="Developer telemetry: 4 repositories, 139 contributions, 20 active days and a 5-day longest streak, as of December 29, 2026."/></p>
-<p align="center"><img src="assets/language-composition.svg" width="100%" alt="Repository language breakdown from GitHub: CodeCraft 99.9% Python, ArthSaarthi 99% Python and DSA 100% Java."/></p>
+<p align="center"><img src="assets/telemetry.svg" width="100%" alt="GitHub public contribution telemetry and animated heatmap with dated statistics"/></p>
+<p align="center"><img src="assets/language-composition.svg" width="100%" alt="GitHub Linguist language breakdown by featured repository"/></p>
 <p align="center">
   <img width="90%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=AadiXLab&amp;theme=dark&amp;background=171017&amp;border=592235&amp;ring=FB7185&amp;fire=F43F5E&amp;currStreakLabel=FB7185&amp;sideLabels=FDA4AF&amp;dates=AF8B99&amp;currStreakNum=FFF1F2&amp;sideNums=FFF1F2"/>
 </p>
@@ -37,20 +42,20 @@ Agentic AI  ·  Reliable software  ·  Applied machine learning
   <img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=AadiXLab&amp;bg_color=171017&amp;color=FDA4AF&amp;line=F43F5E&amp;point=FB7185&amp;area=true&amp;area_color=BE123C&amp;border_color=592235&amp;custom_title=Contribution%20Activity"/>
 </p>
 
-<sub>The telemetry and language cards are dated snapshots of GitHub's displayed public data; the streak and activity widgets refresh via external providers and may be cached. The animated sweep is decorative, not additional activity. See the native contribution calendar below for source data.</sub>
+<sub>The telemetry and language cards display dated GitHub data. A weekly [GitHub Actions refresh](https://github.com/AadiXLab/AadiXLab/actions/workflows/refresh-analytics.yml) is configured; its run history shows whether updates have succeeded. Contribution streak and activity widgets may be cached by external providers. The animated sweep is decorative, not additional activity.</sub>
 
 ## ▸ Featured projects
 
 | Project | What it demonstrates |
 | :-- | :-- |
 | **[CodeCraft](https://github.com/AadiXLab/CodeCraft)** | Agentic GenAI system that converts natural-language requirements into validated, runnable CRUD apps. Combines structured requirement analysis, local RAG, LangGraph orchestration, template-based generation and automated verification. |
-| **[SENTINEL X](#sentinel-x--computer-vision-and-explainable-ai)** · Major project | Context-aware video anomaly detection prototype with object tracking, behavior analysis, dynamic risk scoring and explainable alerts. |
+| **[SENTINEL X](projects/SENTINEL-X.md)** · Major project | Context-aware video anomaly detection prototype with object tracking, behavior analysis, dynamic risk scoring and explainable alerts. |
 | **[ArthSaarthi AI](https://github.com/AadiXLab/ArthSaarthi-LLM-Powered-Financial-Intelligence-System-)** | AI-powered financial planning prototype combining goal forecasting, portfolio modeling, Monte Carlo simulation and a conversational LLM layer. |
 | **[DSA](https://github.com/AadiXLab/DSA)** | Java-based data structures, algorithms and coding-interview problem solving. |
 
 ### SENTINEL X — Computer Vision and Explainable AI
 
-**Major project · AI-based surveillance anomaly detection system**
+**Academic team major project · AI-based surveillance anomaly detection system**
 
 SENTINEL X is an academic computer vision system designed to flag potentially unusual events in CCTV footage and assist a human reviewer. It integrates multi-object tracking with interpretable behavior analysis and a context-aware risk engine.
 
@@ -64,7 +69,41 @@ SENTINEL X is an academic computer vision system designed to flag potentially un
 
 **Stack:** Python · YOLOv8 · OpenCV · Farnebäck optical flow · NumPy · Streamlit
 
-<sub>Academic project; repository and demonstration links have not yet been added.</sub>
+[Technical case study and evaluation protocol](projects/SENTINEL-X.md) · Separate source repository pending the original source package.
+
+### Project architecture and evidence
+
+<p align="center"><img width="100%" src="assets/project-architectures.svg" alt="CodeCraft and ArthSaarthi AI architecture overview derived from their public project documentation."/></p>
+
+<details>
+<summary><strong>CodeCraft · Application screenshots &amp; technical documentation</strong></summary>
+
+<p align="center">
+  <a href="https://github.com/AadiXLab/CodeCraft/blob/main/docs/screenshots/overview.png"><img width="48%" src="https://raw.githubusercontent.com/AadiXLab/CodeCraft/main/docs/screenshots/overview.png" alt="CodeCraft overview dashboard screenshot"/></a>
+  <a href="https://github.com/AadiXLab/CodeCraft/blob/main/docs/screenshots/generated-app.png"><img width="48%" src="https://raw.githubusercontent.com/AadiXLab/CodeCraft/main/docs/screenshots/generated-app.png" alt="CodeCraft generated application screenshot"/></a>
+</p>
+
+[Agentic workflow screenshot](https://github.com/AadiXLab/CodeCraft/blob/main/docs/screenshots/agentic-workflow.png) · [System architecture](https://github.com/AadiXLab/CodeCraft/blob/main/docs/SYSTEM_ARCHITECTURE.md) · [Full application documentation](https://github.com/AadiXLab/CodeCraft)
+
+The project documents seven Streamlit workspaces and five curated offline benchmark application types. These indicate the project's implemented workflow and evaluation scope, not a measured LLM accuracy score.
+
+</details>
+
+<details>
+<summary><strong>ArthSaarthi AI · Architecture and working principles</strong></summary>
+
+The application separates quantitative financial computation from conversational LLM explanations. [Read the documented project design and setup](https://github.com/AadiXLab/ArthSaarthi-LLM-Powered-Financial-Intelligence-System-).
+
+</details>
+
+<details>
+<summary><strong>SENTINEL X · Academic research and evaluation</strong></summary>
+
+The academic report documents a modular computer vision pipeline and an Avenue Dataset evaluation protocol. Raw predictions and complete metric definitions were not available for independent validation, so preliminary results are not presented as verified performance figures. [Read the project case study](projects/SENTINEL-X.md).
+
+</details>
+
+**Problem-solving:** [Java DSA and coding practice repository](https://github.com/AadiXLab/DSA).
 
 ## ▸ Technology stack
 
@@ -95,4 +134,4 @@ SENTINEL X is an academic computer vision system designed to flag potentially un
 ---
 
 <p align="center"><strong><code>&lt; CODE. LEARN. BUILD. REPEAT. /&gt;</code></strong></p>
-<p align="center"><a href="https://github.com/AadiXLab?tab=repositories">Explore all repositories</a> · <a href="https://github.com/AadiXLab">GitHub profile</a></p>
+<p align="center"><a href="https://github.com/AadiXLab?tab=repositories">Explore all repositories</a> · <a href="https://www.linkedin.com/in/aadijaiswal0808/">LinkedIn</a> · <a href="public-resume.md">Public CV</a></p>
