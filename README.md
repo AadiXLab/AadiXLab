@@ -49,7 +49,7 @@ Agentic AI  ·  Reliable software  ·  Applied machine learning
 | Project | What it demonstrates |
 | :-- | :-- |
 | **[CodeCraft](https://github.com/AadiXLab/CodeCraft)** | Agentic GenAI system that converts natural-language requirements into validated, runnable CRUD apps. Combines structured requirement analysis, local RAG, LangGraph orchestration, template-based generation and automated verification. |
-| **[SENTINEL X](projects/SENTINEL-X.md)** · Major project | Context-aware video anomaly detection prototype with object tracking, behavior analysis, dynamic risk scoring and explainable alerts. |
+| **[SENTINEL X](https://github.com/AadiXLab/SENTINEL-X)** · Major project | Context-aware video anomaly detection prototype with object tracking, behavior analysis, dynamic risk scoring and explainable alerts. |
 | **[ArthSaarthi AI](https://github.com/AadiXLab/ArthSaarthi-LLM-Powered-Financial-Intelligence-System-)** | AI-powered financial planning prototype combining goal forecasting, portfolio modeling, Monte Carlo simulation and a conversational LLM layer. |
 | **[DSA](https://github.com/AadiXLab/DSA)** | Java-based data structures, algorithms and coding-interview problem solving. |
 
@@ -69,7 +69,7 @@ SENTINEL X is an academic computer vision system designed to flag potentially un
 
 **Stack:** Python · YOLOv8 · OpenCV · Farnebäck optical flow · NumPy · Streamlit
 
-[Technical case study and evaluation protocol](projects/SENTINEL-X.md) · Separate source repository pending the original source package.
+[Technical case study and evaluation protocol](projects/SENTINEL-X.md) · [Project repository](https://github.com/AadiXLab/SENTINEL-X) · Documentation published; approved source-code import pending.
 
 ### Project architecture and evidence
 
