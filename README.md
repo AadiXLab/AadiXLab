@@ -69,7 +69,7 @@ SENTINEL X is an academic computer vision system designed to flag potentially un
 
 **Stack:** Python · YOLOv8 · OpenCV · Farnebäck optical flow · NumPy · Streamlit
 
-[Technical case study and evaluation protocol](projects/SENTINEL-X.md) · [Project repository](https://github.com/AadiXLab/SENTINEL-X) · Documentation published; approved source-code import pending.
+[Technical case study and evaluation protocol](projects/SENTINEL-X.md) · [Project repository](https://github.com/AadiXLab/SENTINEL-X) · Original team source imported; local setup documented.
 
 ### Project architecture and evidence
 
